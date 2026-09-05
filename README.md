@@ -1,5 +1,6 @@
-# Welcome to GitHub Desktop!
+Начинаю серьёзно обучаться программированию 05.09.26
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+--------------------задания---------------
+1  изучение тоны информации 05.09.26
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+2  из информации попытаться сделать бота в тг который будет как памятка отправляя список заданий на день 05.09.26
